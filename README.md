@@ -30,9 +30,6 @@
 
 ## 📈 Competitive Programming  
 
-### 🧩 Codeforces
-![](https://raw.githubusercontent.com/Horicuz/cf-stats/main/output/light_card.svg)
-
 ### 💻 LeetCode
 ![](https://leetcard.jacoblin.cool/horicuz?animation=true&theme=light&font=Source%20Code%20Pro)
 
