@@ -12,8 +12,13 @@
 - I’m currently **seeking job or internship opportunities** where I can apply my skills, learn from industry professionals, and grow as a developer.  
 - Open to collaborations, research, and challenging projects!
 
----
+📧 **Email:** [ptphoria@gmail.com](mailto:ptphoria@gmail.com)  
+🌐 **Codeforces:** [Horicuz](https://codeforces.com/profile/Horicuz)  
+💼 **LinkedIn:** [linkedin.com/in/horicuz](https://www.linkedin.com/in/horia-ioan-potop-b680a4237/)  
+📝 **CV** [Potop_Horia_Ioan_CV](https://drive.google.com/file/d/13TXcd2glnZC7rDvNj6IsgRRhyekvarhO/view?usp=sharing)
 
+
+---
 ## Tech Stack  
 
 ### Languages
@@ -31,14 +36,6 @@
 ## 📈 Competitive Programming  
 
 ![](https://leetcard.jacoblin.cool/horicuz?animation=true&theme=light&font=Source%20Code%20Pro)
-
----
-
-## 🔗 Connect With Me  
-
-📧 **Email:** [ptphoria@gmail.com](mailto:ptphoria@gmail.com)  
-🌐 **Codeforces:** [Horicuz](https://codeforces.com/profile/Horicuz)  
-💼 **LinkedIn:** [linkedin.com/in/horicuz](https://www.linkedin.com/in/horia-ioan-potop-b680a4237/)
 
 ---
 
