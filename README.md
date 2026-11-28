@@ -4,7 +4,7 @@
 
 ## 👨‍💻 About Me  
 
-🎓 I'm a **third-year Computer Engineering student** at the [Faculty of Automatic Control and Computers](http://acs.pub.ro/),  
+🎓 I'm a **fourth-year Computer Engineering student** at the [Faculty of Automatic Control and Computers](http://acs.pub.ro/),  
 **University POLITEHNICA of Bucharest**.  
 
 - I plan to pursue a **Master’s degree** and potentially a **PhD**, continuing my academic journey in technology and research.  
