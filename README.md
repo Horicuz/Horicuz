@@ -5,7 +5,9 @@
 ## 👨‍💻 About Me  
 
 🎓 I'm a **fourth-year Computer Engineering student** at the [Faculty of Automatic Control and Computers](http://acs.pub.ro/),  
-**University POLITEHNICA of Bucharest**.  
+**University POLITEHNICA of Bucharest**. Currently studying at Télécom Paris university in Institut Polytechnique de Paris.
+
+
 
 - I plan to pursue a **Master’s degree** and potentially a **PhD**, continuing my academic journey in technology and research.  
 - My main interests lie in **Artificial Intelligence**, **Machine Learning**, and **Software Development**.  
